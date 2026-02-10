@@ -1,0 +1,14 @@
+{
+  "name": "Roadmap Post-it",
+  "id": "roadmap-postit-widget",
+  "api": "1.0.0",
+  "widgetApi": "1.0.0",
+  "editorType": ["figjam"],
+  "containsWidget": true,
+  "main": "code.js",
+  "documentAccess": "dynamic-page",
+  "permissions": ["currentuser", "activeusers"],
+  "networkAccess": {
+    "allowedDomains": ["https://*.figma.com", "https://figma.com"]
+  }
+}
